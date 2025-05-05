@@ -1,0 +1,25 @@
+x}
+ "name": "opendevin",
+  "version": "1.0.0",
+  "description": "OpenDevin project",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenDevin/OpenDevin.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OpenDevin/OpenDevin/issues"
+  },
+  "homepage": "https://github.com/OpenDevin/OpenDevin#readme"
+}
